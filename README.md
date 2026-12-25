@@ -4,6 +4,14 @@ Windows 桌面端音视频转文字工具，CustomTkinter 界面。默认使用�
 
 ![界面](assets/screenshot.png)
 
+## 下载便携版
+
+GitHub Releases 提供 Windows x64 便携包（包含 Python 运行时、ffmpeg 和本地模型）：
+
+**https://github.com/Mutsutks/transcribe-gui/releases/latest**
+
+下载后解压，双击 `start.cmd` 即可使用，不需要另外安装 Python、ffmpeg 或模型。
+
 ## 功能
 
 - **本地 / 云端 ASR**：默认本地 SenseVoice int8（CPU 可跑，离线）；可选择 OpenAI 兼容的云端转录 API。
@@ -13,7 +21,9 @@ Windows 桌面端音视频转文字工具，CustomTkinter 界面。默认使用�
 - 输出 Markdown、TXT、SRT、JSONL、meta，自动更新输出目录索引。
 - 结果预览、复制、历史稿件、打开输出目录。
 
-## 安装
+## 从源码运行 / 安装
+
+如果你下载的是 Release 便携包，可以跳过本节。
 
 ### 要求
 

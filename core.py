@@ -56,6 +56,9 @@ def find_ffmpeg(configured: str | None = None) -> str:
         p = Path(configured).expanduser()
         if p.is_file():
             return str(p)
+    for c in (APP_DIR / "ffmpeg" / "ffmpeg.exe", APP_DIR / "ffmpeg" / "bin" / "ffmpeg.exe"):
+        if c.is_file():
+            return str(c)
     exe = shutil.which("ffmpeg")
     if exe:
         return exe
