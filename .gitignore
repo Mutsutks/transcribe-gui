@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+vendor/
+models/
+config.json
+app.log
+*.lnk
+transcripts/
+transcripts_demo/
+.work/
+.tmp/
+build/
+dist/
+*.spec
+.DS_Store
