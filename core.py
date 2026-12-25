@@ -185,6 +185,10 @@ def download_url(
         "progress_hooks": [hook],
         "windowsfilenames": True,
     }
+    try:
+        opts["ffmpeg_location"] = str(Path(find_ffmpeg()).parent)
+    except Exception:
+        pass
     if cookies_file:
         p = Path(cookies_file).expanduser()
         if not p.is_file():

@@ -12,6 +12,7 @@ REPO = "csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17"
 FILES = {
     "model.int8.onnx": 100_000_000,
     "tokens.txt": 100_000,
+    "LICENSE": 50,
 }
 MIRRORS = (
     "https://huggingface.co",
