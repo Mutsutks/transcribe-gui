@@ -143,6 +143,8 @@ transcribe-gui/
 
 本地语音识别使用 [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) 的 sherpa-onnx 导出模型，推理库使用 [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)；界面使用 [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter)；链接下载使用 [yt-dlp](https://github.com/yt-dlp/yt-dlp)；音视频处理使用 ffmpeg。这些第三方组件遵循各自许可证；本仓库不包含模型文件。
 
+便携包中附带的第三方组件和许可证位置汇总见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
 ## English
 
 A Windows desktop app for audio/video transcription. It defaults to an offline SenseVoiceSmall int8 model, supports an optional OpenAI-compatible cloud ASR endpoint, optional LLM proofreading (local Ollama or any OpenAI-compatible chat endpoint), and Bilibili/YouTube URL downloads via yt-dlp. UI: CustomTkinter. Local mode requires no network; only URL download or cloud modes do.
